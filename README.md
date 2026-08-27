@@ -37,3 +37,26 @@ Clone with submodules:
 ```bash
 git clone --recurse-submodules \
     git@github.com:firefly24/Actor-System-Lab-cpp.git
+    
+    
+```
+
+For an existing clone:
+
+```bash
+git submodule update --init --recursive
+```
+
+## Design and investigation notes
+
+- `design_draft.md` records the evolving architecture and design decisions.
+- `progress.md` records development progress and encountered problems.
+- `visual_tracer_prog.py` is an experimental trace-visualization utility.
+- The included images preserve profiling and debugging observations from the
+  original experiments.
+
+## Build status
+
+The historical source and dependency structure have been preserved, but the
+project has not yet been revalidated as a clean standalone build following the
+repository extraction.
