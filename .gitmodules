@@ -1,0 +1,3 @@
+[submodule "dependencies/Concurrent-Queues-Lab-cpp"]
+	path = dependencies/Concurrent-Queues-Lab-cpp
+	url = git@github.com:firefly24/Concurrent-Queues-Lab-cpp.git

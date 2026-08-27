@@ -10,7 +10,7 @@
 #include <map>
 #include <shared_mutex>
 #include <condition_variable>
-#include "../simple_mpmc_queue/mpmc_queue_bounded.h"
+#include "dependencies/Concurrent-Queues-Lab-cpp/mpmc/mpmc_queue_bounded.h"
 #include "../simple_ThreadPool/simple_thread_pool.h"
 #include "actor_model_logger_tracer.h"
 

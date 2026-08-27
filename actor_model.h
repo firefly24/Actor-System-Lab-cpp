@@ -10,7 +10,7 @@
 #include <mutex>
 #include <chrono>
 #include <condition_variable>
-#include "../simple_mpmc_queue/mpmc_queue_bounded.h"
+#include "dependencies/Concurrent-Queues-Lab-cpp/mpmc/mpmc_queue_bounded.h"
 
 template <typename Task> class Actor;
 template <typename Task> class ActorSystem;

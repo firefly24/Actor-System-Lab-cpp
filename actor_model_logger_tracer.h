@@ -11,7 +11,7 @@
 #include <string>
 #include <time.h>
 #include <filesystem>
-#include "../simple_mpmc_queue/mpmc_queue_bounded.h"
+#include "dependencies/Concurrent-Queues-Lab-cpp/mpmc/mpmc_queue_bounded.h"
 
 /**
  * TODO:
